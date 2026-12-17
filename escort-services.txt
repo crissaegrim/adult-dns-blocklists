@@ -20,113 +20,118 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-0.0.0.0 adultfriendfinder.com
-0.0.0.0 adultlook.com
-0.0.0.0 adultsearch.com
-0.0.0.0 ampreviews.net
-0.0.0.0 ashleymadison.com
-0.0.0.0 bedpage.com
-0.0.0.0 bestgfe.ch
-0.0.0.0 doublelist.com
-0.0.0.0 dreamdreamyou.com
-0.0.0.0 eccie.net
-0.0.0.0 eros.com
-0.0.0.0 eroticmonkey.ch
-0.0.0.0 escortbabylon.net
-0.0.0.0 escortbook.com
-0.0.0.0 escortdirectory.com
-0.0.0.0 flushingincall.com
-0.0.0.0 gfemonkey.com
-0.0.0.0 humaniplex.com
-0.0.0.0 internationalsexguide.nl
-0.0.0.0 leartalent.eu
-0.0.0.0 merb.cc
-0.0.0.0 metrogirlsnyc.com
-0.0.0.0 nyasianfitness.com
-0.0.0.0 ourhome2.net
-0.0.0.0 perb.cc
-0.0.0.0 pleasure-palace.club
-0.0.0.0 praivatedelight.cc
-0.0.0.0 preferred411.com
-0.0.0.0 privatedalight.com
-0.0.0.0 privatedelightis.com
-0.0.0.0 privatedelights.app
-0.0.0.0 privatedelights.ch
-0.0.0.0 privatedeliights.com
-0.0.0.0 rubmaps.ch
-0.0.0.0 rubsratings.com
-0.0.0.0 shangrilanyc.com
-0.0.0.0 skipthegames.com
-0.0.0.0 sumosearch.ch
-0.0.0.0 switter.at
-0.0.0.0 terb.cc
-0.0.0.0 theeroticreview.com
-0.0.0.0 theotherboard.com
-0.0.0.0 tnaboard
-0.0.0.0 tryst.link
-0.0.0.0 ts4rent.eu
-0.0.0.0 tsescorts.com
-0.0.0.0 usasexguide.nl
-0.0.0.0 utopiaguide.pl
-0.0.0.0 wikisexguide.com
-0.0.0.0 xoxogirlsny.com
-0.0.0.0 www.adultfriendfinder.com
-0.0.0.0 www.adultlook.com
-0.0.0.0 www.adultsearch.com
-0.0.0.0 www.ampreviews.net
-0.0.0.0 www.ashleymadison.com
-0.0.0.0 www.bedpage.com
-0.0.0.0 www.bestgfe.ch
-0.0.0.0 www.doublelist.com
-0.0.0.0 www.dreamdreamyou.com
-0.0.0.0 www.eccie.net
-0.0.0.0 www.eros.com
-0.0.0.0 www.eroticmonkey.ch
-0.0.0.0 www.escortbabylon.net
-0.0.0.0 www.escortbook.com
-0.0.0.0 www.escortdirectory.com
-0.0.0.0 www.flushingincall.com
-0.0.0.0 www.gfemonkey.com
-0.0.0.0 www.humaniplex.com
-0.0.0.0 www.internationalsexguide.nl
-0.0.0.0 www.leartalent.eu
-0.0.0.0 www.merb.cc
-0.0.0.0 www.metrogirlsnyc.com
-0.0.0.0 www.nyasianfitness.com
-0.0.0.0 www.ourhome2.net
-0.0.0.0 www.perb.cc
-0.0.0.0 www.pleasure-palace.club
-0.0.0.0 www.praivatedelight.cc
-0.0.0.0 www.preferred411.com
-0.0.0.0 www.privatedalight.com
-0.0.0.0 www.privatedelightis.com
-0.0.0.0 www.privatedelights.app
-0.0.0.0 www.privatedelights.ch
-0.0.0.0 www.privatedeliights.com
-0.0.0.0 www.rubmaps.ch
-0.0.0.0 www.rubsratings.com
-0.0.0.0 www.shangrilanyc.com
-0.0.0.0 www.skipthegames.com
-0.0.0.0 www.sumosearch.ch
-0.0.0.0 www.switter.at
-0.0.0.0 www.terb.cc
-0.0.0.0 www.theeroticreview.com
-0.0.0.0 www.theotherboard.com
-0.0.0.0 www.tnaboard
-0.0.0.0 www.tryst.link
-0.0.0.0 www.ts4rent.eu
-0.0.0.0 www.tsescorts.com
-0.0.0.0 www.usasexguide.nl
-0.0.0.0 www.utopiaguide.pl
-0.0.0.0 www.wikisexguide.com
-0.0.0.0 www.xoxogirlsny.com
-0.0.0.0 risingsun8.com
-0.0.0.0 www.risingsun8.com
-0.0.0.0 www.nycsmilingeyes.com
-0.0.0.0 nycsmilingeyes.com
-0.0.0.0 misskyoto.com
-0.0.0.0 www.misskyoto.com
-0.0.0.0 poshkroom.com
-0.0.0.0 spicygirlsny.com
-0.0.0.0 10tenclub.com
+# Format: AdGuard DNS filtering syntax (AdGuard Home, AdGuard DNS).
+#   ||example.com^  blocks example.com and all subdomains (www, m, ...).
+#   /regex/         blocks any hostname matching the pattern.
+#   @@||example^    exempts a hostname from the rules above.
+# Pi-hole v6 reads the ||domain^ rules but ignores /regex/ rules.
+# Regex rules avoid "$" because AdGuard treats it as the modifier separator.
 
+# ---------------------------------------------------------------------------
+# Patterns
+# ---------------------------------------------------------------------------
+
+# Any hostname containing "escort" (escortbabylon, tsescorts, escortalligator,
+# eurogirlsescort, topescortbabes, 5escorts, escort-ads, escortfish, ...).
+/escort/
+@@||escortradar.com^
+
+# Privatedelights and its typosquat mirrors on any TLD.
+/(^|\.)pra?ivated[ae]li+ghts?(is)?\./
+
+# Brands that hop between TLDs (.com, .eu, .ch, .ca, .info, .io, .com.au, ...).
+/(^|\.)(megapersonals|slixa|listcrawler|skipthegames|theeroticreview|tnaboard)\./
+/(^|\.)(bed|(yes|[0-9]+)?back)page\./
+/(^|\.)(erotic|gfe)monkey\./
+/(^|\.)rub(maps|s?ratings|rankings)\./
+/(^|\.)(usa|international|wiki)sexguide\./
+
+# Canadian review boards: merb (Montreal), perb (Vancouver), terb (Toronto).
+/(^|\.)[mpt]erb\./
+
+# ---------------------------------------------------------------------------
+# Directories and classifieds
+# ---------------------------------------------------------------------------
+
+||adultlook.com^
+||adultsearch.com^
+||adultwork.com^
+||cityxguide.com^
+||doublelist.com^
+||eros.ch^
+||eros.com^
+||harlothub.com^
+||humpchies.com^
+||kaufmich.com^
+||ladies.de^
+||ladys.one^
+||leolist.cc^
+||massagerepublic.com^
+||nexlust.com^
+||rendzvous.ai^
+||rosey.link^
+||scarletblue.com.au^
+||sipsap.com^
+||sumosearch.ch^
+||switter.at^
+||tryst.link^
+||ts4rent.eu^
+||us929.com^
+
+# ---------------------------------------------------------------------------
+# Review boards and screening services
+# ---------------------------------------------------------------------------
+
+||amcreviews.com^
+||ampreviews.net^
+||ampsreviews.com^
+||bestgfe.ch^
+||bestgfe.com^
+||date-check.com^
+||eccie.net^
+||findtheseven.com^
+||humaniplex.com^
+||nytandian.com^
+||ourhome2.net^
+||p411.com^
+||preferred411.com^
+||theotherboard.com^
+||ukpunting.com^
+||utopiaguide.pl^
+||worldadultguide.com^
+
+# ---------------------------------------------------------------------------
+# Hookup and affair sites
+# ---------------------------------------------------------------------------
+
+||adultfriendfinder.com^
+||ashleymadison.com^
+
+# ---------------------------------------------------------------------------
+# Agencies and parlors (NYC area)
+# ---------------------------------------------------------------------------
+
+||10tenclub.com^
+||143club.com^
+||34thspany.com^
+||bunnygirlsny.com^
+||dreamdreamyou.com^
+||enjoyenjoyme.com^
+||fantasyhealnyc.com^
+||flushingincall.com^
+||girlsworlds.com^
+||kisskisspop2.com^
+||leartalent.eu^
+||metrogirlsny.com^
+||metrogirlsnyc.com^
+||minipeachangel.com^
+||misskyoto.com^
+||nyasianfitness.com^
+||nycsmilingeyes.com^
+||pleasure-palace.club^
+||poshkroom.com^
+||risingsun8.com^
+||shangrilanyc.com^
+||spicygirlsny.com^
+||xoxogirlsny.com^
+||younggirls88.com^
